@@ -1,8 +1,8 @@
 class CertTransparencyWatcher < Formula
   desc "Watch Certificate Transparency logs for new certificates, unexpected issuers and subdomains"
   homepage "https://errant.solutions/tools/cert-transparency-watcher.html"
-  url "https://github.com/CanuteTheGreat/cert-transparency-watcher/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "e6d2c143bd7508782b8ab1562727a9c651b722fc72d9e720d2cdb3fdd7379d13"
+  url "https://github.com/CanuteTheGreat/cert-transparency-watcher/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "a598b4a6f4c0e1e5323870f81873bceb825325debbe7784f535b7f6a555012a2"
   license "MIT"
 
   depends_on "python@3.13"

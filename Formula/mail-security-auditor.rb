@@ -1,8 +1,8 @@
 class MailSecurityAuditor < Formula
   desc "Audit a domain's SPF (10-lookup limit), DKIM, DMARC, MTA-STS, TLS-RPT, BIMI and MX email security"
   homepage "https://errant.solutions/tools/mail-security-auditor.html"
-  url "https://github.com/CanuteTheGreat/mail-security-auditor/archive/refs/tags/v1.2.1.tar.gz"
-  sha256 "73a9ed900fc03878ac0b0d5b092b37a131d6d02d0e8de2c3618346f1893bf698"
+  url "https://github.com/CanuteTheGreat/mail-security-auditor/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "d186e15545dcb78714ebf20eab4e6b7d9a1a8545df7ba7a4ae57557410e74138"
   license "MIT"
 
   depends_on "python@3.13"

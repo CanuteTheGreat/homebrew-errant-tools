@@ -1,8 +1,8 @@
 class JsonSchemaDiff < Formula
   desc "Classify JSON Schema and OpenAPI changes as breaking, compatible or informational for CI gates"
   homepage "https://errant.solutions/tools/json-schema-diff.html"
-  url "https://github.com/CanuteTheGreat/json-schema-diff/archive/refs/tags/v1.3.1.tar.gz"
-  sha256 "c44a6ca39949945f30f21ea498e82529000dbb4e64207c0486cad5c1f2558661"
+  url "https://github.com/CanuteTheGreat/json-schema-diff/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "e95f0d21399d92b3f9c60da263355b5885dd818b2a156fd693a5d113a1ad3ac6"
   license "MIT"
 
   depends_on "python@3.13"

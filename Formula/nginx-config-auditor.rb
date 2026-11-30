@@ -1,8 +1,8 @@
 class NginxConfigAuditor < Formula
   desc "Static analyzer for nginx configs (follows includes or nginx -T) flagging common misconfigurations"
   homepage "https://errant.solutions/tools/nginx-config-auditor.html"
-  url "https://github.com/CanuteTheGreat/nginx-config-auditor/archive/refs/tags/v1.2.1.tar.gz"
-  sha256 "38974d16e4cf4e803e25d3f3269015c97634d907fd5552b7f9dde1261407169c"
+  url "https://github.com/CanuteTheGreat/nginx-config-auditor/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "1484a9cd82aba6fa56882195e37c5b01d0f7fe6703a2107a486a7feb101d429f"
   license "MIT"
 
   depends_on "python@3.13"
