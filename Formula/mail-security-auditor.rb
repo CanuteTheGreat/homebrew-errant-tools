@@ -17,7 +17,7 @@ class MailSecurityAuditor < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/mail-security-auditor --version")
-    output = shell_output("#{bin}/mail-security-auditor --resolver 127.0.0.1:9 example.invalid 2>&1", 1)
-    assert_match "No SPF record found", output
+    output = shell_output("#{bin}/mail-security-auditor --resolver 127.0.0.1:9 example.invalid 2>&1", 3)
+    assert_match "no DNS resolver reachable", output
   end
 end
