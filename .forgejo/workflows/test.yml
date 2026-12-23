@@ -11,6 +11,10 @@ on:
     - cron: "41 12 * * *"
   workflow_dispatch: {}
 
+# Least privilege: this workflow only reads the repo (no secrets, no pushes).
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: arm64
