@@ -1,8 +1,8 @@
 class AwsWasteFinder < Formula
   desc "Read-only AWS cost-drain scanner across regions with estimated monthly savings"
   homepage "https://errant.solutions/tools/aws-waste-finder.html"
-  url "https://github.com/CanuteTheGreat/aws-waste-finder/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "26943f40490ee69b6345a698678d1a9027fb566cd0e79d37e6bdf273d8600ad7"
+  url "https://github.com/CanuteTheGreat/aws-waste-finder/archive/refs/tags/v1.3.1.tar.gz"
+  sha256 "5cec99b208eaab57c433c518c228087bcd06d56b3c941d646cb9ef6090ad8390"
   license "MIT"
 
   depends_on "python@3.13"
