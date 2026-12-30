@@ -17,6 +17,6 @@ class DockerBaselineAuditor < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/docker-baseline-auditor --version")
-    assert_match "CIS Docker Benchmark", shell_output("#{bin}/docker-baseline-auditor --help")
+    assert_match "against the CIS Benchmark", shell_output("#{bin}/docker-baseline-auditor --help")
   end
 end
