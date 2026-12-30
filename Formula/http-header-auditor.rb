@@ -1,8 +1,8 @@
 class HttpHeaderAuditor < Formula
   desc "Live HTTP security header scanner with an A+ to F grade (HSTS, CSP, cookies, CORS, COOP/CORP, SRI)"
   homepage "https://errant.solutions/tools/http-header-auditor.html"
-  url "https://github.com/CanuteTheGreat/http-header-auditor/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "3dde96dd938feea6a85562824b450d32260ced7e327f85630b24befa9c5b1a2b"
+  url "https://github.com/CanuteTheGreat/http-header-auditor/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "16ab10fd677b1afd144c367e4543f5d6ad382d45655b7a9fa4c799418841f588"
   license "MIT"
 
   depends_on "python@3.13"

@@ -1,8 +1,8 @@
 class DnsHygieneChecker < Formula
   desc "Find dangling DNS records and subdomain-takeover setups, plus CAA and DNSSEC checks, via DoH"
   homepage "https://errant.solutions/tools/dns-hygiene-checker.html"
-  url "https://github.com/CanuteTheGreat/dns-hygiene-checker/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "4488dcb305a9b1575f8564008fd3b4df92cc5d0059d7a6d4ba5eb044c40a276a"
+  url "https://github.com/CanuteTheGreat/dns-hygiene-checker/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "239f1bf948849618010839e191735453a67d12869a9205aac3243f5a0ddea65a"
   license "MIT"
 
   depends_on "python@3.13"

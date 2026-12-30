@@ -1,8 +1,8 @@
 class SshdHardeningAuditor < Formula
   desc "Audit sshd_config, sshd -T or a live SSH server's offered algorithms against CIS/NIST SSH hardening guidance"
   homepage "https://errant.solutions/tools/sshd-hardening-auditor.html"
-  url "https://github.com/CanuteTheGreat/sshd-hardening-auditor/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "5c0a8ecbfcbd0dbdb232b3826e942c395396d8f0db82dbcf79a71201148fcbfc"
+  url "https://github.com/CanuteTheGreat/sshd-hardening-auditor/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "736ee0d1e6e82ff446db996b2cab6a2231f3c75c28bc74299aab45032cc4c309"
   license "MIT"
 
   depends_on "python@3.13"

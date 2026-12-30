@@ -1,8 +1,8 @@
 class TlsCertWatchdog < Formula
   desc "Check TLS certificate expiry, chain, key size and offered protocol versions, including STARTTLS services"
   homepage "https://errant.solutions/tools/tls-cert-watchdog.html"
-  url "https://github.com/CanuteTheGreat/tls-cert-watchdog/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "8796b73da71c082529421d8ec12778155522eafb2ded41805429f538cfe49b18"
+  url "https://github.com/CanuteTheGreat/tls-cert-watchdog/archive/refs/tags/v2.1.0.tar.gz"
+  sha256 "ba00b2c0293172a2d850d8d6afc729c76ad9dc1151fe49aeeb060e5cfd9820af"
   license "MIT"
 
   depends_on "python@3.13"

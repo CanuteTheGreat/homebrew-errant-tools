@@ -1,8 +1,8 @@
 class CronSanityChecker < Formula
   desc "Lint cron schedules: impossible dates, typos, DOM/DOW OR gotcha, DST gaps, plain-English descriptions"
   homepage "https://errant.solutions/tools/cron-sanity-checker.html"
-  url "https://github.com/CanuteTheGreat/cron-sanity-checker/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "1268842670642ce591f33e0215577710354672e90472743c692efe69ceaf871f"
+  url "https://github.com/CanuteTheGreat/cron-sanity-checker/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "9dffa4e05d328f8e587f8818a085c02bd3ed819ac1dea3fbcc1d57025ca4ec1f"
   license "MIT"
 
   depends_on "python@3.13"

@@ -1,8 +1,8 @@
 class DockerBaselineAuditor < Formula
   desc "Read-only Docker host and container baseline checker with CIS Docker Benchmark ids"
   homepage "https://errant.solutions/tools/docker-baseline-auditor.html"
-  url "https://github.com/CanuteTheGreat/docker-baseline-auditor/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "b5023706797026f090fa255bd77d367fed5a835936a0bd33d4a40e1203ee95f3"
+  url "https://github.com/CanuteTheGreat/docker-baseline-auditor/archive/refs/tags/v1.5.0.tar.gz"
+  sha256 "4dc1401d2b50bbf10d69148ebfb38961ec8a0d426cf074f27c56bb84aa0d6da2"
   license "MIT"
 
   depends_on "python@3.13"
