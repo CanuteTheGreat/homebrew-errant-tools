@@ -5,7 +5,6 @@ name: tests
 # that disappears or changes upstream breaks installs even with no commit here).
 on:
   push:
-    branches: [main]
   pull_request:
   schedule:
     - cron: "41 12 * * *"
